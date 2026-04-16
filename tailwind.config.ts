@@ -9,8 +9,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#FFFFFF",
+        foreground: "#1A1A1A",
+        offwhite: "#FAFAFA",
+        gold: {
+          DEFAULT: "#D4AF37",
+          hover: "#C39F2A",
+        }
       },
     },
   },
