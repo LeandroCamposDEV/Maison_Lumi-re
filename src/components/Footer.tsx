@@ -79,7 +79,7 @@ export default function Footer() {
 
       <div className="container mx-auto px-6 md:px-12 mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-white/40">
         <p>&copy; {new Date().getFullYear()} Maison Lumière. Todos os direitos reservados.</p>
-        <p className="mt-4 md:mt-0">Design & Desenvolvimento por Antigravity</p>
+        <p className="mt-4 md:mt-0">Design & Desenvolvimento por Leandro Campos</p>
       </div>
     </footer>
   );
